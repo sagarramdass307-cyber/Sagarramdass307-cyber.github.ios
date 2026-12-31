@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sagar Ram | Software Engineering Student</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c1726;--card:#14243a;--line:#27405f;--text:#eef3f8;--mute:#a5b6ca;--red:#f0555a;--tan:#e3c188}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--bg);color:var(--text);font:16px/1.65 'Bricolage Grotesque',system-ui,sans-serif}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:18px;overflow-x:auto;white-space:nowrap;padding:14px max(20px,calc(50% - 450px))}
+nav a{color:var(--mute);text-decoration:none}
+nav a:hover{color:var(--tan)}
+main{max-width:940px;margin:auto;padding:0 20px}
+header{min-height:70vh;display:flex;align-items:center;justify-content:space-between;gap:30px;flex-wrap:wrap;padding:50px 0}
+h1{font-size:clamp(3.4rem,13vw,7rem);line-height:.95;font-weight:800}
+header p{color:var(--mute);margin:18px 0;max-width:30em}
+.ball{width:min(230px,55vw);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 32% 28%,#ff8a80,#c4262e 55%,#6d0f17);position:relative;overflow:hidden;margin:auto;transition:transform 1s}
+.ball:hover{transform:rotate(360deg)}
+.ball:after{content:"";position:absolute;inset:-10% 42%;border-left:4px dashed #f6e3c5;border-right:4px dashed #f6e3c5}
+section{padding:56px 0;border-top:1px solid var(--line)}
+h2{font-size:2rem;margin-bottom:18px;line-height:1.2}
+h3{color:var(--tan)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:var(--card);border-radius:14px;padding:22px}
+ol{list-style:none;border-left:3px solid var(--tan);padding-left:22px}
+li{margin-bottom:20px}
+.game{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;text-align:center}
+button,.btn{font:inherit;font-weight:600;background:var(--red);color:#1a0507;border:0;border-radius:8px;padding:10px 22px;cursor:pointer;text-decoration:none;display:inline-block}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--tan);outline-offset:2px}
+button:disabled{opacity:.4;cursor:default}
+.row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:14px 0}
+.score{font-size:1.3rem;font-weight:800;color:var(--tan)}
+#pitch{position:relative;height:56px;max-width:520px;margin:18px auto;background:#8a6d45;border-radius:8px;overflow:hidden}
+#zone{position:absolute;left:72%;width:18%;top:0;bottom:0;background:#4f9d69}
+#perfect{position:absolute;left:78%;width:6%;top:0;bottom:0;background:var(--tan)}
+#cball{position:absolute;top:17px;left:0;width:22px;height:22px;border-radius:50%;background:#c4262e;border:2px solid #fff}
+#cards{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;max-width:360px;margin:16px auto}
+#cards button{aspect-ratio:1;padding:0;font-size:1.8rem;background:var(--line);color:var(--text)}
+#cards button.open{background:var(--text)}
+#cards button.done{background:#4f9d69}
+input{font:inherit;width:130px;padding:10px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--text)}
+footer{text-align:center;color:var(--mute);padding:30px}
+</style>
+</head>
+<body>
+<nav><a href="#about">About Me</a><a href="#into">What I'm Into</a><a href="#journey">My Journey</a><a href="#projects">Projects</a><a href="#cricket">Cricket</a><a href="#memory">Memory Match</a><a href="#guess">Guess The Number</a></nav>
+<main>
+<header>
+  <div>
+    <h1>Sagar<br>Ram</h1>
+    <p>Software Engineering student, 1st semester, at IUB Rahim Yar Khan Campus. I like writing code and playing cricket.</p>
+    <a class="btn" href="#cricket">Play a game</a>
+  </div>
+  <div class="ball" aria-hidden="true"></div>
+</header>
+
+<section id="about"><h2>About Me</h2>
+<p>Hi, I'm Sagar. I have just started my Software Engineering degree at the Islamia University of Bahawalpur, Rahim Yar Khan Campus. I am learning how software is built, one program at a time.</p></section>
+
+<section id="into"><h2>What I'm Into</h2>
+<div class="grid">
+<div class="card"><h3>💻 Coding</h3><p>Turning ideas into things that work, and finding out why they sometimes don't.</p></div>
+<div class="card"><h3>🏏 Cricket</h3><p>The game I enjoy most. Timing and patience matter here, just like in debugging.</p></div>
+</div></section>
+
+<section id="journey"><h2>My Journey</h2>
+<ol>
+<li><h3>Now: 1st semester</h3>Started Software Engineering at IUB and building programming basics.</li>
+<li><h3>Next goal</h3>Get comfortable with problem solving and data structures.</li>
+<li><h3>Later goal</h3>Build real projects and find an internship.</li>
+</ol></section>
+
+<section id="projects"><h2>Projects</h2>
+<div class="grid">
+<div class="card"><h3>Portfolio website</h3><p>This page, made with HTML, CSS and JavaScript.</p></div>
+<div class="card"><h3>Browser games</h3><p>Cricket, Memory Match and Guess The Number, all playable below.</p></div>
+</div></section>
+
+<section id="cricket"><h2>Cricket Game</h2>
+<div class="game">
+<p>Press Hit when the ball is in the green area (2 or 4 runs). The gold strip is a SIX. Missing is a wicket. You get 12 balls and 3 wickets. Spacebar also hits.</p>
+<p class="score" id="cscore" aria-live="polite"></p>
+<div id="pitch"><div id="zone"></div><div id="perfect"></div><div id="cball"></div></div>
+<p id="cmsg" aria-live="polite">Press Bowl to start.</p>
+<div class="row"><button id="bowl">Bowl</button><button id="hit" disabled>Hit</button><button id="creset">Restart</button></div>
+</div></section>
+
+<section id="memory"><h2>Memory Match Game</h2>
+<div class="game">
+<p class="score" id="mscore" aria-live="polite"></p>
+<div id="cards"></div>
+<button id="mreset">New game</button>
+</div></section>
+
+<section id="guess"><h2>Guess The Number Game</h2>
+<div class="game">
+<p>I'm thinking of a number from 1 to 100. You have 7 tries.</p>
+<form class="row" id="gform"><input id="ginput" type="number" min="1" max="100" required aria-label="Your guess"><button id="gbtn">Guess</button></form>
+<p class="score" id="gmsg" aria-live="polite"></p>
+<button id="greset">New number</button>
+</div></section>
+</main>
+<footer>© 2026 Sagar Ram</footer>
+
+<script>
+const $=id=>document.getElementById(id);
+
+/* Cricket */
+let runs,wkts,balls,pos,frame=null;
+const over=()=>balls>=12||wkts>=3;
+function board(){$('cscore').textContent=`Runs ${runs} | Wickets ${wkts}/3 | Balls ${balls}/12`}
+function cReset(){cancelAnimationFrame(frame);frame=null;runs=wkts=balls=0;$('cball').style.left='0';$('cmsg').textContent='Press Bowl to start.';$('bowl').disabled=false;$('hit').disabled=true;board()}
+function bowl(){
+  if(frame||over())return;
+  $('bowl').disabled=true;$('hit').disabled=false;$('cmsg').textContent='Ball coming...';
+  const duration=900+Math.random()*700,start=performance.now();
+  (function move(t){
+    pos=Math.max(0,(t-start)/duration*100);
+    $('cball').style.left=pos+'%';
+    if(pos>=100){finish(null);return}
+    frame=requestAnimationFrame(move);
+  })(start);
+}
+function finish(at){
+  if(!frame)return;
+  cancelAnimationFrame(frame);frame=null;balls++;
+  const centre=at===null?-1:at+2; // ball centre, approx %
+  let msg;
+  if(centre>=78&&centre<=84){runs+=6;msg='SIX! 🎉'}
+  else if(centre>=72&&centre<=90){const r=Math.random()<.5?2:4;runs+=r;msg=r+' runs!'}
+  else{wkts++;msg=at===null?'Bowled! You missed it.':(centre<72?'Too early, you are out!':'Too late, you are out!')}
+  if(over())msg+=` Innings over. Final score: ${runs}.`;
+  $('cmsg').textContent=msg;board();
+  $('hit').disabled=true;$('bowl').disabled=over();
+}
+$('bowl').onclick=bowl;
+$('hit').onclick=()=>finish(pos);
+$('creset').onclick=cReset;
+document.addEventListener('keydown',e=>{if(e.code==='Space'&&frame){e.preventDefault();finish(pos)}});
+
+/* Memory */
+let open,moves,pairs,timer;
+function mReset(){
+  clearTimeout(timer);open=[];moves=pairs=0;
+  const icons=['🏏','💻','🏆','⚡','🚀','🎯','📚','🔥'];
+  const deck=[...icons,...icons];
+  for(let i=deck.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[deck[i],deck[j]]=[deck[j],deck[i]]}
+  $('cards').innerHTML='';
+  deck.forEach((icon,i)=>{
+    const b=document.createElement('button');
+    b.setAttribute('aria-label','Card '+(i+1));
+    b.onclick=()=>flip(b,icon);
+    $('cards').appendChild(b);
+  });
+  $('mscore').textContent='Moves: 0';
+}
+function flip(b,icon){
+  if(open.length===2||b.textContent)return;
+  b.textContent=icon;b.className='open';b.setAttribute('aria-label',icon);open.push(b);
+  if(open.length<2)return;
+  moves++;
+  const [a,c]=open;
+  if(a.textContent===c.textContent){a.className=c.className='done';open=[];pairs++}
+  else timer=setTimeout(()=>{open.forEach(x=>{x.textContent='';x.className='';x.setAttribute('aria-label','Hidden card')});open=[]},800);
+  $('mscore').textContent=pairs===8?`You won in ${moves} moves! 🏆`:`Moves: ${moves}`;
+}
+$('mreset').onclick=mReset;
+
+/* Guess */
+let secret,tries;
+function gReset(){secret=1+Math.floor(Math.random()*100);tries=7;$('gmsg').textContent='Tries left: 7';$('ginput').value='';$('ginput').disabled=$('gbtn').disabled=false}
+$('gform').onsubmit=e=>{
+  e.preventDefault();
+  const n=Number($('ginput').value);
+  if(!Number.isInteger(n)||n<1||n>100){$('gmsg').textContent='Enter a whole number from 1 to 100.';return}
+  tries--;
+  let msg=n===secret?`Correct! It was ${secret}. 🎉`:tries===0?`Out of tries. It was ${secret}.`:`${n<secret?'Too low':'Too high'}. Tries left: ${tries}`;
+  $('gmsg').textContent=msg;$('ginput').value='';
+  if(n===secret||tries===0)$('ginput').disabled=$('gbtn').disabled=true;
+};
+$('greset').onclick=gReset;
+
+cReset();mReset();gReset();
+</script>
+</body>
+</html>
